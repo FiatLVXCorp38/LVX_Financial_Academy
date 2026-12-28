@@ -1,17 +1,17 @@
-# FIAT LVX Financial Academy — v0.2.2
+# FIAT LVX Financial Academy — v0.2.3
 
-A React + Vite educational prototype featuring eight foundational course outlines, a candle-recognition assessment, a bull/bear market-decision assessment, original SVG diagrams, scoring, and review explanations.
+React + Vite educational prototype with eight foundational course outlines, candle-recognition and bull/bear market-decision assessments, original SVG diagrams, scoring, and review explanations.
 
-## Deploy to GitHub Pages
+## GitHub Pages deployment (important)
 
 1. Extract this ZIP.
-2. Replace the files in the root of your academy repository with these files. Make sure the `.github/workflows/deploy.yml` file is included; GitHub hides the `.github` folder in some file pickers, so upload it using Git or GitHub's web editor if needed.
-3. Commit the changes to the `main` branch.
-4. In the repository, open **Settings → Pages**. Under **Build and deployment**, select **GitHub Actions** as the source.
-5. Open **Actions** and wait for **Deploy FIAT LVX Financial Academy to GitHub Pages** to finish successfully.
-6. Open the Pages URL shown in **Settings → Pages** and hard-refresh the browser (Ctrl+Shift+R).
+2. Replace the repository contents with the contents of this folder. Keep the `.github` folder and its `workflows/deploy.yml` file. It must be at exactly `.github/workflows/deploy.yml` in the repository, not at the repository root.
+3. Commit and push to `main`.
+4. In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+5. Open **Actions**. The workflow named **Deploy FIAT LVX Financial Academy** should run. Wait for both Build and Deploy jobs to complete successfully.
+6. Open the Pages URL shown under **Settings → Pages**, then hard-refresh with Ctrl+Shift+R.
 
-The included workflow builds the site into `dist` and publishes that folder. The Vite configuration uses relative asset paths so the app can run at either a project Pages URL or a user/organization Pages URL.
+The workflow builds the React/Vite source into `dist` and publishes that built output. Do not publish the raw repository root as a static site; `index.html` points to JSX source that must first be compiled by Vite.
 
 ## Run locally
 
@@ -22,13 +22,6 @@ npm install
 npm run dev
 ```
 
-To create a production build:
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Current scope
 
-This is a front-end prototype. It does not yet include user accounts, payments, protected membership access, saved progress, or a database. The chart examples are schematic educational illustrations, not live market data. Educational content only; trading involves substantial risk.
+This is a front-end prototype. It does not yet include user accounts, payments, protected membership access, saved progress, or a database. Chart examples are schematic educational illustrations, not live market data. Educational content only; trading involves substantial risk.
