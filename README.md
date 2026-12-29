@@ -1,4 +1,4 @@
-# FIAT LVX Financial Academy — v0.2.3
+# FIAT LVX Financial Academy — v0.3.0
 
 React + Vite educational prototype with eight foundational course outlines, candle-recognition and bull/bear market-decision assessments, original SVG diagrams, scoring, and review explanations.
 
@@ -25,3 +25,10 @@ npm run dev
 ## Current scope
 
 This is a front-end prototype. It does not yet include user accounts, payments, protected membership access, saved progress, or a database. Chart examples are schematic educational illustrations, not live market data. Educational content only; trading involves substantial risk.
+
+
+## v0.3.0 learning feedback
+- Answers now trigger immediate correct/incorrect feedback.
+- Each response explains the correct concept, reviews why the other choices do not fit, and provides an LVX trading takeaway.
+- Candle lessons reinforce context over isolated pattern signals.
+- Market-decision lessons reinforce the LVX 1H / 30M / 15M / 5M hierarchy.
